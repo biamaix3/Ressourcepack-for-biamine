@@ -205,6 +205,17 @@
       {
         "when": {
           "floats": [
+            6010
+          ]
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "music_disc_variants:item/ice_boat/ice_boat"
+        }
+      },
+      {
+        "when": {
+          "floats": [
             6005
           ]
         },
