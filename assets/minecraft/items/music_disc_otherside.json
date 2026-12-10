@@ -216,6 +216,28 @@
       {
         "when": {
           "floats": [
+            6011
+          ]
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "music_disc_variants:item/elytra_race/elytra_race"
+        }
+      },
+        {
+        "when": {
+          "floats": [
+            6012
+          ]
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "music_disc_variants:item/build_trophy/build_christmas_trophy"
+        }
+      },
+      {
+        "when": {
+          "floats": [
             6005
           ]
         },
