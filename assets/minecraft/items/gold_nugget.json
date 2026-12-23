@@ -14,6 +14,28 @@
           "type": "minecraft:model",
           "model": "ornaments:item/bia/bia"
         }
+      },
+      {
+        "when": {
+          "floats": [
+            6002
+          ]
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "ornaments:item/xe/xe"
+        }
+      },
+      {
+        "when": {
+          "floats": [
+            6003
+          ]
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "ornaments:item/star/star"
+        }
       }
     ],
     "fallback": {
